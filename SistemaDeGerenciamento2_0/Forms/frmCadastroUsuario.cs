@@ -1,18 +1,13 @@
-﻿using DevExpress.XtraGrid;
-using DevExpress.XtraSplashScreen;
+﻿using DevExpress.XtraSplashScreen;
 using SistemaDeGerenciamento2_0.Class;
 using SistemaDeGerenciamento2_0.Context;
 using SistemaDeGerenciamento2_0.Properties;
 using System;
 using System.Collections.Generic;
 using System.Data;
-using System.Data.Entity;
 using System.Drawing;
 using System.Linq;
-using System.Threading;
-using System.Web.UI.WebControls;
 using System.Windows.Forms;
-using static SistemaDeGerenciamento2_0.Class.Estados;
 
 namespace SistemaDeGerenciamento2_0.Forms
 {

@@ -1,15 +1,5 @@
-﻿using DevExpress.XtraEditors;
-using SistemaDeGerenciamento2_0.Class;
-using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System;
 using System.Windows.Forms;
-using static SistemaDeGerenciamento2_0.Class.Estados;
 
 namespace SistemaDeGerenciamento2_0.Forms
 {

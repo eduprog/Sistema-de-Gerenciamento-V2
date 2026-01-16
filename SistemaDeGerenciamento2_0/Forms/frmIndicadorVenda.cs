@@ -1,19 +1,12 @@
-﻿using DevExpress.CodeParser;
-using DevExpress.XtraCharts;
-using DevExpress.XtraEditors;
+﻿using DevExpress.XtraCharts;
 using DevExpress.XtraSplashScreen;
 using SistemaDeGerenciamento2_0.Class;
 using SistemaDeGerenciamento2_0.Context;
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
-using System.Runtime.Remoting.Contexts;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Documents;
 using System.Windows.Forms;
 
 namespace SistemaDeGerenciamento2_0.Forms

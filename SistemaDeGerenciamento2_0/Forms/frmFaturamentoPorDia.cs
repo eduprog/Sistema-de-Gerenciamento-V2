@@ -1,25 +1,11 @@
-﻿using DevExpress.DataAccess.Sql;
-using DevExpress.XtraEditors;
-using DevExpress.XtraGrid.Design;
-using DevExpress.XtraGrid.Extensions;
-using DevExpress.XtraLayout.Filtering.Templates;
-using DevExpress.XtraSplashScreen;
-using Microsoft.EntityFrameworkCore.Internal;
+﻿using DevExpress.XtraSplashScreen;
 using SistemaDeGerenciamento2_0.Class;
 using SistemaDeGerenciamento2_0.Context;
-using SistemaDeGerenciamento2_0.Models;
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
-using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Web.UI.WebControls;
 using System.Windows.Forms;
-using SqlDataSource = DevExpress.DataAccess.Sql.SqlDataSource;
 
 namespace SistemaDeGerenciamento2_0.Forms
 {

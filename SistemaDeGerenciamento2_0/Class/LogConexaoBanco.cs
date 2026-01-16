@@ -1,9 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.IO;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace SistemaDeGerenciamento2_0.Class
 {
@@ -11,7 +7,9 @@ namespace SistemaDeGerenciamento2_0.Class
     {
         public static void EscreverArquivoDeLogStringConexaoBanco(string _dadosConexao)
         {
-            StreamWriter sw = new StreamWriter(@"C:\Users\israe\source\repos\SistemaDeGerenciamento2_0\SistemaDeGerenciamento2_0\LogConexaoBanco.txt");
+            var caminhoLog = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "LogConexaoBanco.txt");
+
+            StreamWriter sw = new StreamWriter(caminhoLog);
             sw.WriteLine(_dadosConexao);
             sw.Close();
         }

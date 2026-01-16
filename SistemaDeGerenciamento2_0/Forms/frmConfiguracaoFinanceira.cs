@@ -1,7 +1,5 @@
 ﻿using DevExpress.Data.Linq.Helpers;
-using DevExpress.Utils;
 using DevExpress.Utils.Menu;
-using DevExpress.XtraBars.Docking;
 using DevExpress.XtraEditors;
 using DevExpress.XtraGrid.Views.Grid;
 using DevExpress.XtraSplashScreen;
@@ -9,16 +7,10 @@ using SistemaDeGerenciamento2_0.Class;
 using SistemaDeGerenciamento2_0.Properties;
 using System;
 using System.Data;
-using System.Data.SqlClient;
 using System.Linq;
-using System.Runtime.Remoting.Contexts;
-using System.Security.Cryptography;
 using System.Windows.Forms;
-using static System.Windows.Forms.ImageList;
-using System.Data.Entity;
 using SistemaDeGerenciamento2_0.Context;
 using SistemaDeGerenciamento2_0.Models;
-using DevExpress.XtraScheduler.iCalendar.Components;
 
 namespace SistemaDeGerenciamento2_0.Forms
 {

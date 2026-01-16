@@ -3,10 +3,13 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Web.UI.WebControls;
+using System.Windows.Shapes;
 using DevExpress.Office.Utils;
+using DevExpress.Pdf.Native;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata;
 using SistemaDeGerenciamento2_0.Models;
+using System.IO;
 
 namespace SistemaDeGerenciamento2_0.Context
 {
@@ -51,7 +54,8 @@ namespace SistemaDeGerenciamento2_0.Context
         private string CaminhoArquivoConexao() 
         {
 
-            string caminho = @"C:\Users\israe\source\repos\SistemaDeGerenciamento2_0\SistemaDeGerenciamento2_0\LogConexaoBanco.txt";
+            string caminho = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "LogConexaoBanco.txt");
+
 
 
             List<string> dadosConexao = System.IO.File.ReadAllLines(caminho).ToList();

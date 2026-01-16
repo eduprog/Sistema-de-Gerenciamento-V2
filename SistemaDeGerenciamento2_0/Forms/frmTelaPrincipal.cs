@@ -1,14 +1,7 @@
-﻿using DevExpress.ClipboardSource.SpreadsheetML;
-using DevExpress.Data.ODataLinq.Helpers;
+﻿using DevExpress.Data.ODataLinq.Helpers;
 using DevExpress.LookAndFeel;
-using DevExpress.Office.Model;
-using DevExpress.Utils.Extensions;
-using DevExpress.Utils.VisualEffects;
-using DevExpress.XtraScheduler;
 using DevExpress.XtraSplashScreen;
-using DevExpress.XtraVerticalGrid.Painters;
 using Microsoft.EntityFrameworkCore.Internal;
-using Microsoft.Win32;
 using SistemaDeGerenciamento2_0.Class;
 using SistemaDeGerenciamento2_0.Context;
 using SistemaDeGerenciamento2_0.Forms;

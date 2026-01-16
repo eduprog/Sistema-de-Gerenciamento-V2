@@ -5,12 +5,8 @@ using System.Data;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
-using DevExpress.XtraSplashScreen;
-using System.Diagnostics;
 using SistemaDeGerenciamento2_0.Context;
 using SistemaDeGerenciamento2_0.Models;
-using Microsoft.Win32;
-using DevExpress.Utils.MVVM;
 using System.Threading.Tasks;
 
 namespace SistemaDeGerenciamento2_0.Forms

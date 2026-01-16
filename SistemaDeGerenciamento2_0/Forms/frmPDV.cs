@@ -1,20 +1,12 @@
-﻿using DevExpress.Data.Filtering.Helpers;
-using DevExpress.Office.Utils;
-using DevExpress.XtraEditors;
-using DevExpress.XtraEditors.Filtering.Templates;
-using DevExpress.XtraSplashScreen;
+﻿using DevExpress.XtraSplashScreen;
 using SistemaDeGerenciamento2_0.Class;
 using SistemaDeGerenciamento2_0.Context;
 using SistemaDeGerenciamento2_0.Models;
-using SistemaDeGerenciamento2_0.Properties;
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace SistemaDeGerenciamento2_0.Forms

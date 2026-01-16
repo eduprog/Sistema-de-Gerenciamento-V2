@@ -8,8 +8,6 @@ using System.Windows.Forms;
 using DevExpress.XtraGrid.Columns;
 using DevExpress.XtraGrid.Views.Grid;
 using System.Data;
-using Microsoft.IdentityModel.Tokens;
-using SistemaDeGerenciamento2_0.Models;
 
 namespace SistemaDeGerenciamento2_0.Forms
 {

@@ -1,7 +1,6 @@
 ﻿using SistemaDeGerenciamento2_0.Class;
 using SistemaDeGerenciamento2_0.Context;
 using SistemaDeGerenciamento2_0.Models;
-using SistemaDeGerenciamento2_0.Properties;
 using System;
 using System.Data;
 using System.Drawing;

@@ -1,9 +1,6 @@
-﻿using DevExpress.Data.ODataLinq.Helpers;
-using DevExpress.XtraSplashScreen;
-using SistemaDeGerenciamento2_0.Context;
+﻿using DevExpress.XtraSplashScreen;
 using System;
 using System.Drawing;
-using System.Linq;
 using System.Windows.Forms;
 
 namespace SistemaDeGerenciamento2_0.Forms

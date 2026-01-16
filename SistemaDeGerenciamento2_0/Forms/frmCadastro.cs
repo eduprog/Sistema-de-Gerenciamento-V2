@@ -1,16 +1,9 @@
-﻿using DevExpress.Utils.Extensions;
-using DevExpress.XtraGrid.Columns;
+﻿using DevExpress.XtraGrid.Columns;
 using DevExpress.XtraGrid.Views.Grid;
 using DevExpress.XtraGrid.Views.Grid.ViewInfo;
 using DevExpress.XtraSplashScreen;
 using SistemaDeGerenciamento2_0.Class;
-using SistemaDeGerenciamento2_0.Context;
-using SistemaDeGerenciamento2_0.Models;
-using SistemaDeGerenciamento2_0.Properties;
 using System;
-using System.Collections.Generic;
-using System.Data;
-using System.Linq;
 using System.Windows.Forms;
 
 namespace SistemaDeGerenciamento2_0.Forms

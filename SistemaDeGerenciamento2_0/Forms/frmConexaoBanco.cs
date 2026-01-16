@@ -1,13 +1,5 @@
-﻿using DevExpress.XtraEditors;
-using SistemaDeGerenciamento2_0.Class;
+﻿using SistemaDeGerenciamento2_0.Class;
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace SistemaDeGerenciamento2_0.Forms
@@ -20,6 +12,7 @@ namespace SistemaDeGerenciamento2_0.Forms
         public frmConexaoBanco()
         {
             InitializeComponent();
+            this.txtSenha.EditValue = "YourStrong@2025";
         }
 
         private void btnFechar_Click(object sender, EventArgs e)

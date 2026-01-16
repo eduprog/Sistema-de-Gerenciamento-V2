@@ -1,5 +1,4 @@
 ﻿using DevExpress.Utils.Extensions;
-using DevExpress.XtraLayout.Customization;
 using DevExpress.XtraSplashScreen;
 using SistemaDeGerenciamento2_0.Context;
 using SistemaDeGerenciamento2_0.Forms;
@@ -7,8 +6,6 @@ using SistemaDeGerenciamento2_0.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace SistemaDeGerenciamento2_0.Class
 {

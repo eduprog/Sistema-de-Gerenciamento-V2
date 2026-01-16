@@ -1,12 +1,7 @@
-﻿using DevExpress.Data.PivotGrid;
-using DevExpress.Utils.Extensions;
-using DevExpress.XtraSplashScreen;
-using SistemaDeGerenciamento2_0.Class;
+﻿using SistemaDeGerenciamento2_0.Class;
 using SistemaDeGerenciamento2_0.Context;
 using SistemaDeGerenciamento2_0.Models;
-using SistemaDeGerenciamento2_0.Properties;
 using System;
-using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
